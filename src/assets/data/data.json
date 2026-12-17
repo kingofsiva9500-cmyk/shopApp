@@ -1,0 +1,151 @@
+
+
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Sleeve Shirt for Men",
+      "price": 500,
+      "category": "Royal Plum Textured Short-Sleeve Shirt",
+      "image": "PhotoOne.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.7,
+        "count": 154
+       
+      }
+    },
+    {
+      "id": 2,
+      "title": "Seafoam Blue",
+      "price": 700,
+      "category": "The Aavir Pure Cotton Kurta Shirt",
+      "image": "PhotoTwo.webp",
+      "status": false,
+      "rating": {
+        "rate": 3.5,
+        "count": 89
+      }
+    },
+    {
+      "id": 3,
+      "title": " Rose Pink",
+      "price": 900,
+      "category": "The Arlo Premium Stripe Shirt",
+      "image": "PhotoThree.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 276
+      }
+    },
+    {
+      "id": 4,
+      "title": "Metro Sky Stripe Shirt",
+      "price": 1100,
+      "category": "Metro Sky Stripe Shirt  Comfort Fabric",
+      "image": "PhotoFour.webp",
+      "status": false,
+      "rating": {
+        "rate": 2.8,
+        "count": 47
+      }
+    },
+    {
+      "id": 5,
+      "title": "Sand & Pearl",
+      "price": 1300,
+      "category": "The Veyra Contrast Performance Shirt",
+      "image": "PhotoFive.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.9,
+        "count": 632
+      }
+    },
+    {
+      "id": 6,
+      "title": " Kurta Shirt",
+      "price": 1500,
+      "category": "Jet Black Plain Breathable Kurta Shirt",
+      "image": "PhotoSix.webp",
+      "status": false,
+      "rating": {
+        "rate": 3.9,
+        "count": 118
+      }
+    },
+    {
+      "id": 7,
+      "title": "Sky Blue",
+      "price": 1700,
+      "category": "The Arlo Premium Stripe Shirt",
+      "image": "PhotoSeven.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 205
+      }
+    },
+    {
+      "id": 8,
+      "title": "Sky Blue",
+      "price": 1900,
+      "category": "The Arlo Premium Stripe Shirt ",
+      "image": "PhotoEight.webp",
+      "status": false,
+      "rating": {
+        "rate": 2.6,
+        "count": 39
+      }
+    },
+    {
+      "id": 9,
+      "title": "Kurta Shirt",
+      "price": 2100,
+      "category": "White Haven Casual",
+      "image": "PhotoNine.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.1,
+        "count": 321
+      }
+    },
+    {
+      "id": 10,
+      "title": "Brushstroke Shirt",
+      "price": 2200,
+      "category": "Urban Horizon Brushstroke Shirt",
+      "image": "PhotoTen.webp",
+      "status": false,
+      "rating": {
+        "rate": 3.7,
+        "count": 142
+      }
+    },
+    {
+      "id": 11,
+      "title": "Casual Shirt",
+      "price": 2300,
+      "category": "Ocean Stripe Casual Shirt",
+      "image": "PhotoEleven.webp",
+      "status": false,
+      "rating": {
+        "rate": 4.8,
+        "count": 517
+      }
+    },
+    {
+      "id": 12,
+      "title": "Textured Shirt",
+      "price": 2500,
+      "category": "Espresso Brown Textured Shirt",
+      "image": "PhotoTwelve.webp",
+      "status": false,
+      "rating": {
+        "rate": 3.2,
+        "count": 74
+      }
+    }
+  ]
+}
